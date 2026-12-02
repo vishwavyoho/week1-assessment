@@ -3,3 +3,6 @@ python-dotenv
 pandas
 matplotlib
 numpy
+notebook
+ipykernel
+nbconvert
