@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific exclusions
+.env
+.venv/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+
